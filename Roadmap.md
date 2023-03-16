@@ -1,3 +1,5 @@
+Related https://github.com/wekan/wekan/discussions/4859
+
 It would help a lot if contributors would help make minimal HTML4 and CSS to this Multiverse Meteor prototype https://github.com/wekan/php that is visible in Netsurf webbrowser https://www.netsurf-browser.org . This would make WeKan work on many operating systems where Netsurf exists, but there is no Firefox/Chromium, or not enough RAM to run Firefox/Chromium. Netsurf needs much less RAM.
 
 If possible, send with pull request this way: https://github.com/wekan/wekan/wiki/Emoji
