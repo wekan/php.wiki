@@ -17,3 +17,7 @@ https://design-system.service.gov.uk/
 Meteor WeKan accessibility issue: https://github.com/wekan/wekan/issues/459
 
 This Multiverse PHP prototype, by being mostly just minimal HTML4/CSS, is already much more accessible that Meteor WeKan.
+
+More about Multiverse WeKan: https://github.com/wekan/wekan/issues/4578
+
+MongoDB to SQLite and Minio progress: https://github.com/wekan/minio-metadata
